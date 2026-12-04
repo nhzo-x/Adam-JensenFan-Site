@@ -196,7 +196,7 @@ let songs = [
 
     { title: "High (Unlovable)", year: "2025", image: "images/high.jpg", lyrics: "The road to hell is \n Paved with the bodies \n Of good men, of good men \n So, I guess I'll be bad, so I guess I'll be bad" },
 
-      /*2026*/
+      /*2026 Hymns*/
 
     { title: "Cellophane", year: "2026", image: "images/hymns.jpg", lyrics: "I'm slowly fading away \n I'm not okay" },
 
@@ -217,6 +217,10 @@ let songs = [
     { title: "Sigh", year: "2026", image: "images/hymns.jpg", lyrics: "My pain is invisible \n Thoughts can't be trusted" },
 
     { title: "Melancholy Man", year: "2026", image: "images/hymns.jpg", lyrics: "Burn it all away \n Wash my sins away" },
+
+    /*2026 singles*/
+
+    { title: "Into the Blur", year: "2026", image: "images/intotheblur.jpg", lyrics: "Chasing a moment\n That was never mine" },
 ];
 
 let today = new Date();
