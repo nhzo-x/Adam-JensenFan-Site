@@ -242,6 +242,7 @@ body.hymns-era button{
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 20px;
     align-items: stretch;
+    margin-top: 30px;
     margin: 40px auto;
     max-width: 1200px;
 }
@@ -377,9 +378,9 @@ body.hymns-era button{
 h2 {
   color: lightgrey;
   text-align: center;
-  font-size: 300%;
+  font-size: 60px !important;
   font-family: 'Road Rage', sans-serif;
-  font-weight: bolder;
+  font-weight: normal !important;
   border-bottom: 2px solid lightgray;
   width: 200px !important;
   margin: 0 auto;
@@ -418,7 +419,8 @@ body.hymns-era h4 {
   text-align: center;
   font-family: manrope;
   color: lightgray;
-  font-size: 150%;
+  font-size: 100%;
+  margin-bottom: -20px;
 }
 
 .listennow {
@@ -561,7 +563,7 @@ footer{
   }
 
   h2 {
-    width: 200px !important;
+    width: 250px !important;
     font-size: 400% !important;
     white-space: normal;
   }
@@ -608,6 +610,11 @@ body {
     flex-direction: column; 
     text-align: center; 
   } 
+
+  .p2 {
+    font-size: 120%;
+    margin-bottom: -20px;
+  }
   
   .featured-content { 
     grid-template-columns: 1fr; 
