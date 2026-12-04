@@ -195,6 +195,11 @@ let restlessSongs= [
     {
         title: "Smithereens",
         image: "images/hymns.jpg"
+    },
+
+    {
+        title: "Into the Blur",
+        image: "images/intotheblur.jpg"
     }
 ]
 
