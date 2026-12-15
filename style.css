@@ -423,6 +423,13 @@ body.hymns-era h4 {
   margin-bottom: -20px;
 }
 
+.last-updated {
+  text-align: center;
+  color: lightgray;
+  font-size: small;
+  margin-top: -10px;
+}
+
 .listennow {
   text-align: center;
   color: white;
@@ -614,6 +621,11 @@ body {
   .p2 {
     font-size: 120%;
     margin-bottom: -20px;
+  }
+
+  .last-updated {
+    font-size: 90%;
+    margin-top: -70px;
   }
   
   .featured-content { 
