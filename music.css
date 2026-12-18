@@ -351,8 +351,8 @@ body.hymns-era .navbar a:hover {
 }
 
 .daily-song-content img {
-  width: 200px;
-  height: 200px;
+  width: 250px;
+  height: 250px;
   object-fit: cover;
   border-radius: 10px;
   box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.6);
