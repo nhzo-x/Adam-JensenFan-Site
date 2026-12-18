@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="about.css">
+    <link rel="stylesheet" href="scroll.css">
 
 <script>
     let savedPageEra = sessionStorage.getItem("era");
@@ -41,7 +43,7 @@
     </nav>
 </header>
     <main>
-    <div class="intro">
+    <div class="intro reveal">
         <img class="adam-photo" src="images/adam1.jpg" alt="Adam Jensen photo">
     <div class="intro-text">
         <p>
@@ -54,7 +56,7 @@
     </div>
 </div>
 
-<section class="era-selector">
+<section class="era-selector reveal">
 
     <h3>SELECT AN ERA</h3>
 
@@ -68,7 +70,7 @@
 
 <div class="release-featured">
 
-    <section class="latest-single">
+    <section class="latest-single reveal">
         <h2 class="playing-now">New Release</h2>
         <p class="p2">Check out the latest single from Adam Jensen!</p>
 
@@ -87,7 +89,7 @@
     </section>
 
 
-<div class="featured-card">
+<div class="featured-card reveal">
     <h2>Featured</h2>
     <p class="p2">Listen to Adam's debut Album, Hymns for the Damned!</p>
 
@@ -148,8 +150,9 @@
 
 
 </section>
-    <h4>Connect</h4> 
-    <div class="contact-links">
+
+    <h4 class="reveal">Connect</h4> 
+    <div class="contact-links reveal">
     <a href="https://www.instagram.com/adamjensenmusic/" target="_blank">Instagram</a>    
     <a href="https://www.facebook.com/AdamJensenMusic/" target="_blank">Facebook</a>    
     <a href="https://www.tiktok.com/@AdamJensenMusic" target="_blank">TikTok</a>    
@@ -160,4 +163,5 @@
 <footer>&copy; 2026 nhzo.x | Not affiliated with Adam Jensen</footer>
 </body>
 <script src="era.js"></script>
+<script src="scroll.js"></script>
 </html>
