@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="about.css">
+    <link rel="stylesheet" href="scroll.css">
     
 <script>
     let savedPageEra = sessionStorage.getItem("era");
@@ -39,7 +40,7 @@
 </header>
 
 <main>
-<div class="about-container">
+<div class="about-container reveal">
     
     <div class="about-content-card">
         <h2>The Story</h2>
@@ -49,7 +50,7 @@
         <p>Most recently, Jensen disappeared for a year to write and record, and self-produce his debut album Hymns for the Damned. All from his garage. </p>
     </div>
     
-    <div class="about-content-card">
+    <div class="about-content-card reveal">
     <h2>The Music</h2>
     <p>Jensen's music draws heavily from the experiences that shaped his life. His songs often explore addiction, isolation, relationships, and mental struggles. His strong, gritty vocals and raw production give his music a very deep, confessional quality.</p>
 
@@ -59,7 +60,7 @@
     <p>Discover his entire solo discography here: <a href="music.html"><strong>MUSIC</strong></a></p>
     </div>
 
-<div class="about-content-card">
+<div class="about-content-card reveal">
     <h2>Hymns for the Damned</h2>
 
     <p>After the release of his single <strong>High (Unloveable) </strong> in 2025, Jensen stepped away from the public eye for a year. In 2026 Jensen came back with his debut solo album, Hymns for the Damned, written, recorded, and self-produced from his garage. This album represents a deeply personal period of his life, and a new chapter in his solo career. </p>
@@ -68,20 +69,20 @@
 
 </div>
 
-    <div class="about-photo-wrapper">
+    <div class="about-photo-wrapper reveal">
         <img class="about-photo" src="images/adamjensen4.jpg" alt="Adam Jensen photo">
 
 
-    <div class="fun-fact-card">
+    <div class="fun-fact-card reveal">
         <h3>Did You Know?</h3>
         <p>The opening of his song <strong>"Sigh"</strong> features the sound of his audience at his Denver show in 2025.</p>
     </div>
 
-        <div class="about-photo-wrapper">
+        <div class="about-photo-wrapper reveal">
         <img class="about-photo" src="images/adamjensen5.jpg" alt="Adam Jensen photo">
 </div>
 
-    <div class="fun-fact-card">
+    <div class="fun-fact-card reveal">
         <h3>Cover Art</h3> 
         <div class="song-pill">
 
@@ -106,5 +107,6 @@
 </footer>
 <a href="#top" class="back-to-top">↑ Back to Top</a>
 <script src="era.js"></script>
+<script src="scroll.js"></script>
 </body>
 </html>
