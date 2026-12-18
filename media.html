@@ -1,35 +1,37 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="media.css">
-    
-<script>
-    let savedPageEra = sessionStorage.getItem("era");
+    <link rel="stylesheet" href="scroll.css">
 
-    if (savedPageEra === "mid") {
-        document.documentElement.classList.add("mid-era");
-    }
+    <script>
+        let savedPageEra = sessionStorage.getItem("era");
 
-    if (savedPageEra === "hymns") {
-        document.documentElement.classList.add("hymns-era");
-    }
-</script>
+        if (savedPageEra === "mid") {
+            document.documentElement.classList.add("mid-era");
+        }
+
+        if (savedPageEra === "hymns") {
+            document.documentElement.classList.add("hymns-era");
+        }
+    </script>
 
     <title>Adam Jensen Fan Site</title>
-     <link rel="icon" type="image/png" href="images/aletter.png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="icon" type="image/png" href="images/aletter.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Road+Rage&family=Ruslan+Display&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Ruslan+Display&display=swap" rel="stylesheet">
 </head>
+
 <body>
-<header>    
+
+<header>
     <h1>Adam Jensen</h1>
+
     <nav class="navbar">
         <a href="index.html">Home</a>
         <a href="about.html">About</a>
@@ -37,58 +39,60 @@
         <a href="media.html">Media</a>
     </nav>
 </header>
-   
-<div class="photos-videos">
-        <a class="media-links" href="#photos">Photos</a> |
-        <a class="media-links" href="#videos">Videos</a>
+
+<div class="photos-videos reveal">
+    <a class="media-links" href="#photos">Photos</a> |
+    <a class="media-links" href="#videos">Videos</a>
 </div>
 
-<section class="show-gallery" id="photos">
-    <h2>Live</h2>
 
-    <p class="show-info">
-        Marquis Theater · Denver, Colorado · March 22nd, 2025 
+<section class="show-gallery" id="photos">
+    <h2 class="reveal">Live</h2>
+
+    <p class="show-info reveal">
+        Marquis Theater · Denver, Colorado · March 22nd, 2025
     </p>
 
     <div class="gallery">
-         <a href="images/denver1.jpg" target="_blank">
-        <img src="images/denver1.jpg" alt="Adam Jensen performing in Denver in 2025">
+
+        <a href="images/denver1.jpg" target="_blank">
+            <img class="reveal" src="images/denver1.jpg" alt="Adam Jensen performing in Denver in 2025">
         </a>
 
         <a href="images/denver2.jpg" target="_blank">
-        <img src="images/denver2.jpg" alt="Adam Jensen performing in Denver in 2025">
+            <img class="reveal" src="images/denver2.jpg" alt="Adam Jensen performing in Denver in 2025">
         </a>
 
         <a href="images/denver3.jpg" target="_blank">
-        <img src="images/denver3.jpg" alt="Adam Jensen performing in Denver in 2025">
+            <img class="reveal" src="images/denver3.jpg" alt="Adam Jensen performing in Denver in 2025">
         </a>
-        
+
         <a href="images/denver4.jpg" target="_blank">
-        <img src="images/denver4.jpg" alt="Adam Jensen performing in Denver in 2025">
+            <img class="reveal" src="images/denver4.jpg" alt="Adam Jensen performing in Denver in 2025">
         </a>
-        
+
         <a href="images/denver5.jpg" target="_blank">
-        <img src="images/denver5.jpg" alt="Adam Jensen performing in Denver in 2025">
+            <img class="reveal" src="images/denver5.jpg" alt="Adam Jensen performing in Denver in 2025">
         </a>
-         
+
         <a href="images/denver6.jpg" target="_blank">
-        <img src="images/denver6.jpg" alt="Adam Jensen performing in Denver in 2025">
+            <img class="reveal" src="images/denver6.jpg" alt="Adam Jensen performing in Denver in 2025">
         </a>
 
     </div>
 
-    <p class="credit">
+    <p class="credit reveal">
         Photos courtesy of Adam Jensen / @adamjensenmusic
     </p>
+</section>
 
-    </section>
 
-<section class="video-section" id="videos">
-    <h2>Videos</h2>
+<section class="video-section reveal" id="videos">
+    <h2 class="reveal">Videos</h2>
 
-    <div class="videos">
+<div class="videos">
 
-        <div class="video-item">
+    <div class="video-item reveal">
         <h3>Cellophane</h3>
         <iframe
             width="560"
@@ -97,10 +101,9 @@
             title="Adam Jensen - Cellophane"
             allowfullscreen>
         </iframe>
-        </div>
+    </div>
 
-
-         <div class="video-item">
+    <div class="video-item reveal">
         <h3>Drugs - Lived, Stripped Version</h3>
         <iframe
             width="560"
@@ -109,14 +112,17 @@
             title="Adam Jensen - Drugs (Live, Stripped Version)"
             allowfullscreen>
         </iframe>
-        </div>
-
     </div>
 
+</div>
 </section>
 
-
 <footer>&copy; 2026 nhzo.x | Not affiliated with Adam Jensen</footer>
+
 <a href="#top" class="back-to-top">↑ Back to Top</a>
+
 <script src="era.js"></script>
+<script src="scroll.js"></script>
+
 </body>
+</html>
