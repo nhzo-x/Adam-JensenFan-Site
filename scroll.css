@@ -1,0 +1,65 @@
+
+/* --- SCROLL REVEAL ANIMATION --- */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition:
+        opacity 0.8s ease-in-out,
+        transform 0.8s ease-in-out;
+}
+
+/* Scrolling down: fade in and slide up */
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Scrolling back up: stay visible and slide down */
+.reveal.seen:not(.visible) {
+    opacity: 1;
+    transform: translateY(35px);
+}
+
+/* Daily Song stays visible when scrolling back up */
+.daily-song-content.reveal:not(.visible) {
+    opacity: 1;
+}
+
+/* FIX: Nested About page reveal elements */
+.about-photo-wrapper.reveal.seen .fun-fact-card.reveal {
+    opacity: 1;
+}
+
+.about-photo-wrapper.reveal.seen .fun-fact-card.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.gallery img.reveal {
+    transition:
+        opacity 1.1s ease,
+        transform 1.1s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.gallery img.reveal:not(.visible) {
+    transform: translateY(25px);
+}
+
+.gallery img.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.video-item.reveal {
+    opacity: 0;
+    transform: translateY(25px);
+    transition:
+        opacity 1.1s ease,
+        transform 1.1s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.video-item.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
